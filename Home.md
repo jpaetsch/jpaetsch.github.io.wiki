@@ -1,6 +1,6 @@
 Welcome to the jpaetsch.github.io wiki!
 
-Current workflow: work on master branch
+Current workflow: work exclusively on the master branch
 
 `npm start` - test on localhost
 
